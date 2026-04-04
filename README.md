@@ -68,3 +68,7 @@ Open `world_data_analysis.R` in RStudio (or any R environment) and run the scrip
 setwd("path/to/worlddata")
 source("world_data_analysis.R")
 ```
+
+---
+
+README written with the assistance of [Claude Code](https://claude.ai/code) by Anthropic.
